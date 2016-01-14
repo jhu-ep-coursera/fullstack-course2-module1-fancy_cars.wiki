@@ -5,15 +5,24 @@ If you have have a general question that is not specific to the Module 1 content
 * [Can I turn the assignment in late?](#q-can-i-turn-the-assignment-in-late)
 
 ## Requirements
+* [rq03.1 - implement create user method](#q-rq031-is-failing)
 * [rq03.2 - assignment code has create_todolist method](#q-rq032-is-failing)
 
 ### Assignments
 -------
 #### Q: Can I turn the assignment in late? 
-
 **A:** Yes. Please refer to the grading policy [here](https://www.coursera.org/learn/rails-with-active-record/supplement/F62jG/grading).
 
 ### Requirements
 -----------
+#### Q: rq03.1 is failing?
+**A:** Make sure your `create_user` method accepts a hash of params. Its method signature should look like this:  
+    
+    def create_user(params)
+
+The method is called like this:  
+    
+    assignment.create_user(:username => "joesmith", :password_digest => "xxxx")
+
 #### Q: rq03.2 is failing?
 **A:** You can't pass `params` to `TodoList.create` as it is. The keys of `params` are `name` and `due_date`. You need to use these to set the `list_name` and `list_due_date` of the `TodoList`.

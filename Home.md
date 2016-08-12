@@ -24,10 +24,10 @@ If you have have a general question that is not specific to the Module 1 content
 
 The method is called like this:  
     
-    assignment.create_user(:username => "joesmith", :password_digest => "xxxx")
+    assignment.create_user(username: "joesmith", password_digest: "xxxx")
 
 #### Q: rq03.2 is failing?
-**A:** You can't pass `params` to `TodoList.create` as it is. The keys of `params` are `name` and `due_date`. You need to use these to set the `list_name` and `list_due_date` of the `TodoList`.
+**A:** You can't pass `params` to `TodoList.create` as is. The keys of `params` are `name` and `due_date`. You need to use these to set the `list_name` and `list_due_date` of the `TodoList`.
 
 #### Q: What $1 stands for?
 **A:** `$1`, `$2`, etc. refer to parenthesized captures within a regex: given `/a(.)b(.)c/`, `$1` will be the character between `a` and `b` and `$2` the character between `b` and `c`.  $` and $' mean the strings before and after the string that matched the entire regex (which is itself in $&), respectively. [stackoverflow](http://stackoverflow.com/questions/6673847/what-are-rubys-numbered-global-variables). 

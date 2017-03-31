@@ -7,7 +7,7 @@ If you have have a general question that is not specific to the Module 1 content
 ## Requirements
 * [rq03.1 - implement create user method](#q-rq031-is-failing)
 * [rq03.2 - assignment code has create_todolist method](#q-rq032-is-failing)
-* [What $1 stands for?](#q-what-1-stands-for)
+* [What does `$1` stand for?](#q-what-does-1-stand-for)
 * [How to delete table and generate model again?](#q-how-to-delete-table-and-generate-model-again)
 
 ### Assignments
